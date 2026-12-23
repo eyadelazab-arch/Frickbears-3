@@ -3484,5 +3484,15 @@ document.getElementById("fbStart").addEventListener("click", function () {
 </body>
   
   <!-- Custom PostBody code is injected here -->
-  
+  <script>
+  const link = document.createElement('link');
+  link.rel = 'manifest';
+  link.href = './app.webmanifest';
+  document.head.appendChild(link);
+
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('./sw.js');
+  }
+</script>
+
 </html>
