@@ -1,0 +1,10 @@
+{
+  "name": "Five Nights at Frickbear's 3",
+  "short_name": "Frickbear's 3",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#000000",
+  "theme_color": "#000000"
+}
